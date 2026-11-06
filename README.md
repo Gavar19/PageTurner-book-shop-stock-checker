@@ -1,3 +1,5 @@
+CODE CURRENTLY HIDDEN AS IT IS PART OF MY ASSIGNMENT, WILL MAKE PUBLIC AFTER IT HAS BEEN MARKED.
+
 PageTurner Stock Checker is a C++ console program I built for my Programming Fundamentals module. It lets bookshop staff process customer orders for six titles.
 
 The program asks for the customer's full name, then goes through each title one at a time and asks how many copies they want. Quantities have to be whole numbers from 0 to 20. If someone types letters or a number outside that range, the program clears the bad input and asks again rather than crashing or skipping ahead. Entering 0 skips that title.
