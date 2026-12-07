@@ -1,4 +1,3 @@
-CODE CURRENTLY HIDDEN AS IT IS PART OF MY ASSIGNMENT, WILL MAKE PUBLIC AFTER IT HAS BEEN MARKED.
 
 PageTurner Stock Checker is a C++ console program I built for my Programming Fundamentals module. It lets bookshop staff process customer orders for six titles.
 
